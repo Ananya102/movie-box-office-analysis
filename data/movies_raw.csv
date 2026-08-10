@@ -1,0 +1,671 @@
+movie_id,title,genre,director,lead_actor,studio,release_year,release_month,budget_usd,revenue_usd,imdb_rating,runtime_min,vote_count
+468,Silent Kingdom,ROMANCE,Director F,Actor 28,20th Century Studios,2010,5,8245207.51,8006440.33,6.1,109.0,9691
+525,Silent Legacy,Horror,Director T,Actor 20,Legendary,2020,1,6222242.18,4400159.48,6.0,97.0,39620
+410,Wild Shadow,Drama,Director C,Actor 07,Warner Bros,2014,7,36953918.53,57055732.9,7.1,88.0,3100
+215,Crimson Requiem,Horror,Director B,Actor 29,20th Century Studios,2024,9,7584763.22,8755411.25,6.0,96.0,13565
+648,Lost Echo 2,Sci-Fi,Director L,Actor 02,Walt Disney Studios,2015,3,29045353.52,48866819.23,6.6,131.0,30579
+402,Final Storm,ROMANCE,Director J,Actor 36,MGM,2009,9,3506556.75,3273246.64,6.3,102.0,45181
+49,Shattered Empire,Adventure,Director I,Actor 37,Sony Pictures,2016,2,23064275.14,32684067.97,6.2,118.0,14132
+316,Last Storm,Thriller,Director L,Actor 22,20th Century Studios,2009,6,48504132.07,42612592.67,6.5,78.0,17687
+171,Crimson Storm,Adventure,Director O,Actor 31,Paramount,2021,10,35676168.79,34491242.21,6.3,142.0,45773
+92,Shattered Kingdom,Fantasy,Director L,Actor 08,Universal,2018,12,58472203.92,141794694.77,6.5,106.0,7855
+458,Golden Storm,Romance,Director A,Actor 10,20th Century Studios,2020,5,22742574.68,16760861.73,6.1,80.0,2388
+318,Golden Horizon,Animation,Director K,Actor 32,A24,2013,4,63237121.09,151339273.77,6.6,96.0,17774
+412,Lost Odyssey 3,SCI-FI,Director J,Actor 06,Walt Disney Studios,2019,11,35641499.41,60664377.1,6.1,75.0,5629
+633,Last Frontier 2,Fantasy,Director F,Actor 02,Universal,2015,3,34138362.09,33029605.91,6.6,95.0,78589
+377,Eternal Echo,ACTION,Director J,Actor 33,Walt Disney Studios,2010,5,39411557.53,55471887.75,5.8,127.0,17224
+467,Silent Protocol,Action,Director N,Actor 25,Legendary,2008,4,36344737.92,67110503.92,6.8,75.0,4928
+112,Last Echo,Romance,Director N,Actor 34,Universal,2012,1,6919400.53,7887555.54,6.8,123.0,11440
+103,Wild Shadow,Animation,Director P,Actor 27,Universal,2024,1,36964595.28,48769701.58,6.5,129.0,52373
+337,Crimson Echo,Thriller,Director O,Actor 20,20th Century Studios,2021,8,29536008.77,42862696.65,6.9,83.0,62555
+59,Final Frontier,Horror,Director E,Actor 23,Universal,2011,6,4878985.56,5012918.58,5.9,81.0,13104
+530,Last Empire,Fantasy,Director P,Actor 09,MGM,2018,1,30274925.71,45238398.02,6.2,97.0,13288
+143,Last Requiem,Drama,Director G,Actor 16,Warner Bros,2019,7,9818104.59,9703404.5,6.5,117.0,3770
+160,Lost Legacy,Thriller,Director D,Actor 40,Sony Pictures,2012,5,59493413.27,72013683.31,7.0,116.0,13389
+156,Broken Protocol,ACTION,Director P,Actor 26,20th Century Studios,2020,2,49194713.32,30993152.55,6.4,140.0,20182
+569,Last Horizon,COMEDY,Director M,Actor 26, Lionsgate  ,2010,7,26484357.23,22853536.21,6.4,132.0,31016
+46,Eternal Storm,Comedy,Director Q,Actor 16,,2006,11,23803683.82,34110137.63,7.0,95.0,8156
+636,Crimson Frontier,Animation,Director R,Actor 27,Paramount,2007,6,,82360714.47,5.7,124.0,44006
+325,Crimson Empire,Adventure,Director N,Actor 23,Lionsgate,2009,7,35823298.33,110784784.79,6.9,108.0,15553
+81,Golden Protocol,Action,Director J,Actor 04,MGM,2009,8,15633000.72,20123109.95,5.6,108.0,11923
+469,Eternal Frontier,Action,Director Q,Actor 13,Warner Bros,2022,2,72592292.9,100929379.18,6.7,107.0,11811
+643,Lost Horizon,Romance,Director R,Actor 26,Lionsgate,2009,10,15986021.18,20948985.47,6.7,124.0,17572
+96,Crimson Odyssey,Romance,Director O,Actor 09,MGM,2015,7,12072150.92,13006786.76,5.8,111.0,42196
+487,Shattered Echo,Romance,Director H,Actor 36,Legendary,2008,7,17218868.91,21107808.41,7.1,126.0,16413
+334,Eternal Horizon,Animation,Director H,Actor 23,A24,2013,10,29223311.62,56918444.42,6.7,99.0,42490
+170,Wild Kingdom,Fantasy,Director C,Actor 14,A24,2017,9,29207230.49,28278251.59,6.5,109.0,3503
+580,Wild Echo 2,Comedy,Director K,Actor 11,Walt Disney Studios,2017,5,35058040.81,65104431.66,6.9,111.0,40539
+238,Eternal Storm,Fantasy,Director R,Actor 26,Lionsgate,2024,7,62040820.17,226149877.85,,105.0,8071
+455,Silent Frontier 2,Sci-Fi,Director P,Actor 19,Paramount,2010,8,38732504.15,76736383.91,6.4,146.0,30238
+451,Hidden Odyssey 2,Action,Director C,Actor 17,A24,2021,12,63069427.01,162758912.66,6.5,107.0,23186
+379,Eternal Legacy 3,Thriller,Director L,Actor 10,Lionsgate,2019,1,61225400.74,28381467.72,6.3,110.0,271972
+285,Crimson Kingdom,Animation,Director D,Actor 27, A24  ,2019,3,38330190.88,59333216.98,,,75622
+328,Broken Echo,Comedy,Director K,Actor 03,20th Century Studios,2010,8,8435013.2,14667887.15,6.7,142.0,31581
+564,Crimson Empire,HORROR,Director K,Actor 28,Sony Pictures,2021,6,10281177.52,12948817.94,6.3,95.0,97967
+371,Golden Legacy,Thriller,Director B,Actor 12,Lionsgate,2013,7,30614804.06,59088534.98,6.2,128.0,21823
+471,Lost Legacy,ANIMATION,Director N,Actor 10,Lionsgate,2019,7,61360436.44,106674389.77,6.6,115.0,309656
+11,Silent Storm,Comedy,Director K,Actor 19,Sony Pictures,2005,10,,24300307.63,6.9,139.0,16343
+452,Golden Echo,Sci-Fi,Director C,Actor 29,Universal,2020,11,28801727.81,54836503.21,6.8,141.0,18816
+324,Rising Legacy,Action,Director A,Actor 07,Sony Pictures,2015,9,48100952.9,126533695.4,6.6,128.0,39088
+548,Last Horizon,Drama,Director O,Actor 37, Legendary  ,2020,2,8151397.61,8889745.9,6.6,107.0,12820
+245,Last Echo,Animation,Director G,Actor 16,20th Century Studios,2005,9,43196793.95,60437951.64,6.8,101.0,13522
+211,Hidden Echo 3,Comedy,Director N,Actor 38, Sony Pictures  ,2011,4,11417459.42,12477261.37,7.0,118.0,14141
+32,Eternal Horizon,Sci-Fi,Director A,Actor 13,Lionsgate,2023,9,21703463.04,28096606.0,5.9,103.0,22144
+145,Lost Reckoning,Horror,Director C,Actor 01,20th Century Studios,2019,4,1475154.57,1691354.75,5.9,99.0,56569
+346,Wild Echo 3,Action,Director L,Actor 35,Legendary,2022,4,37430719.93,58180818.54,6.6,112.0,27515
+362,Last Echo,Horror,Director F,Actor 12,Universal,2023,3,1528742.49,2299100.93,5.4,93.0,26158
+212,Rising Legacy,Animation,Director A,Actor 05,A24,2007,5,43631999.76,50939837.72,5.8,80.0,13616
+113,Hidden Kingdom,Adventure,Director S,Actor 19,Universal,2011,3,134425602.32,181603771.06,6.7,138.0,4170
+233,Shattered Frontier,HORROR,Director T,Actor 20,Warner Bros,2005,3,5244652.88,3447621.22,5.7,104.0,10920
+396,Hidden Requiem,Fantasy,Director O,Actor 03,Legendary,2016,11,38814328.69,97734204.26,7.1,106.0,13436
+558,Shattered Reckoning,Thriller,Director J,Actor 18,Paramount,2005,1,43495418.95,12874572.43,6.3,124.0,110192
+210,Wild Protocol,Thriller,Director J,Actor 07,Legendary,2007,9,30427492.57,35400989.76,6.6,122.0,52676
+207,Eternal Kingdom,Sci-Fi,Director T,Actor 11,A24,2024,1,56415398.46,62001727.64,6.2,116.0,33892
+466,Broken Reckoning,SCI-FI,Director N,Actor 16,Legendary,2024,5,38969147.37,112393680.93,7.1,119.0,7208
+106,Golden Requiem,Action,Director I,Actor 35,Legendary,2006,1,38144028.9,49338729.7,6.8,107.0,1329
+583,Rising Storm,Fantasy,Director A,Actor 07,A24,2015,2,76078917.21,75709783.44,6.3,135.0,47764
+189,Eternal Horizon,Romance,Director G,Actor 03, 20th Century Studios  ,2014,10,16882816.28,12282623.65,6.2,115.0,4328
+237,Broken Horizon,Fantasy,Director C,Actor 10, nan  ,2005,10,43698836.65,45049362.79,6.5,94.0,18107
+341,Last Shadow,Horror,Director I,Actor 20,MGM,2024,2,1559831.18,2367708.57,6.3,84.0,9570
+494,Final Horizon,Adventure,Director R,Actor 07,Walt Disney Studios,2010,7,34838639.03,40943571.06,6.4,110.0,7184
+594,Golden Odyssey,Comedy,Director G,Actor 40,Universal,2009,4,18433780.99,12447182.97,6.7,122.0,11187
+401,Wild Empire,Drama,Director E,Actor 27, Lionsgate  ,2017,4,11250417.55,9382784.83,5.9,75.0,10492
+82,Eternal Protocol,Comedy,Director T,Actor 25,MGM,2012,12,11319041.28,25113648.97,6.2,104.0,852
+38,Crimson Protocol 2,Comedy,Director K,Actor 13,20th Century Studios,2016,7,17210092.82,32473074.27,6.8,109.0,19607
+443,Wild Odyssey,ROMANCE,Director N,Actor 22,Legendary,2006,7,18698105.95,26003248.08,7.0,100.0,86089
+588,Shattered Horizon 2,Sci-Fi,Director S,Actor 17,Walt Disney Studios,2011,12,24339273.75,42178364.6,6.5,110.0,35787
+464,Broken Frontier,Sci-Fi,Director A,Actor 13,20th Century Studios,2014,10,20681960.57,25651683.98,6.4,131.0,18441
+418,Shattered Legacy 3,HORROR,Director B,Actor 36,20th Century Studios,2005,11,6154237.96,6648868.21,6.1,110.0,27034
+267,Eternal Requiem,Thriller,Director B,Actor 19,Legendary,2009,12,57219081.03,78974101.45,6.1,104.0,4727
+104,Hidden Kingdom,Sci-Fi,Director E,Actor 03,Sony Pictures,2018,10,69400273.44,68600558.09,5.9,135.0,33665
+186,Silent Storm,Sci-Fi,Director K,Actor 07,A24,2019,9,83037410.22,154729169.04,6.1,111.0,3598
+430,Lost Empire,ADVENTURE,Director N,Actor 14,Lionsgate,2009,5,48021984.69,81185901.6,6.7,98.0,33803
+98,Hidden Horizon,Horror,Director O,Actor 20,20th Century Studios,2017,10,2758828.54,3013346.11,5.9,94.0,21617
+313,Hidden Storm,Romance,Director F,Actor 03,Universal,2014,11,6747781.54,7758541.1,6.2,90.0,11761
+348,Hidden Odyssey,Sci-Fi,Director H,Actor 15,Warner Bros,2021,4,22642910.28,32552429.95,6.7,,5455
+390,Rising Echo,Thriller,Director J,Actor 21,Paramount,2018,3,22445418.82,18235710.76,5.7,129.0,6688
+124,Wild Empire,Animation,Director H,Actor 05,Warner Bros,2012,10,58059827.93,37038570.74,6.4,94.0,51854
+108,Silent Empire,Sci-Fi,Director E,Actor 26,Paramount,2017,10,68996136.13,69433339.57,6.0,130.0,41490
+454,Rising Kingdom,Adventure,Director P,Actor 20,MGM,2024,6,17887351.71,46248718.98,6.1,139.0,17397
+292,Last Protocol,Romance,Director P,Actor 10,Paramount,2022,6,13246720.07,10040219.59,6.1,103.0,16841
+538,Golden Shadow,Comedy,Director F,Actor 36,,2011,7,14172358.3,29873155.82,6.4,153.0,2544
+407,Wild Frontier,Sci-Fi,Director D,Actor 13,Universal,2019,5,39929782.66,56235579.58,6.5,130.0,5749
+519,Silent Requiem,Sci-Fi,Director M,Actor 02,Universal,2021,2,31486137.88,55432919.5,6.3,99.0,31807
+54,Eternal Requiem,Animation,Director K,Actor 33,Paramount,2023,6,49072969.15,100184057.61,5.8,93.0,17305
+353,Final Requiem,SCI-FI,Director G,Actor 06,MGM,2012,2,144355417.38,181873914.42,6.0,97.0,7319
+537,Lost Reckoning,Animation,Director L,Actor 12,Universal,2024,9,53712374.5,64191430.3,6.8,90.0,37693
+476,Golden Shadow,Comedy,Director G,Actor 34,Paramount,2018,6,14809456.7,22060966.58,6.1,113.0,8731
+107,Crimson Echo,Sci-Fi,Director Q,Actor 02,Universal,2013,5,95883835.17,174231099.27,6.4,110.0,13415
+128,Final Shadow,Horror,Director I,Actor 06,20th Century Studios,2012,1,3312409.9,4456882.24,5.5,117.0,5969
+599,Lost Reckoning,Drama,Director T,Actor 22,Legendary,2016,5,39080848.73,38368258.96,6.4,100.0,9573
+517,Last Reckoning,Adventure,Director G,Actor 28,Universal,2017,11,74369627.75,175508642.53,6.4,76.0,59232
+102,Lost Kingdom,Thriller,Director E,Actor 11,20th Century Studios,2022,3,10255837.51,12677541.44,5.7,107.0,6934
+265,Silent Frontier 2,Fantasy,Director F,Actor 32,Paramount,2022,2,39640002.47,48339288.24,6.2,113.0,15160
+339,Shattered Reckoning,Animation,Director N,Actor 05,MGM,2008,5,65698742.25,132812390.5,6.8,83.0,28987
+486,Lost Shadow,ROMANCE,Director P,Actor 18,20th Century Studios,2011,9,11125003.58,7404790.67,6.2,121.0,19783
+125,Final Echo,Comedy,Director C,Actor 36,Legendary,2009,11,25790061.63,80686258.01,7.1,108.0,20204
+634,Silent Protocol 2,Fantasy,Director L,Actor 02,Lionsgate,2023,9,44691231.6,66262203.27,6.1,117.0,12540
+205,Rising Protocol,Drama,Director T,Actor 17,Walt Disney Studios,2005,8,19744639.95,16792508.74,6.4,113.0,15037
+524,Broken Horizon,Adventure,Director C,Actor 31,A24,2011,8,76152061.61,143866977.37,7.0,95.0,19396
+178,Silent Kingdom,Sci-Fi,Director I,Actor 28,Legendary,2021,5,34174052.31,77232211.21,6.2,85.0,3161
+231,Shattered Reckoning,Thriller,Director C,Actor 04,Warner Bros,2020,10,53138888.23,28888918.53,6.6,121.0,6192
+47,Lost Frontier,Action,Director D,Actor 12,Warner Bros,2014,12,11859288.29,16104150.3,6.4,97.0,17543
+146,Final Echo,Romance,Director T,Actor 19,A24,2013,11,13299560.53,19757961.8,,133.0,11076
+555,Eternal Legacy,Thriller,Director N,Actor 40,Sony Pictures,2013,11,28515217.29,46444014.07,7.3,99.0,18356
+391,Rising Reckoning 2,Horror,Director Q,Actor 08,Paramount,2011,12,3879321.9,3884400.95,6.2,93.0,6769
+234,Wild Protocol,Horror,Director N,Actor 25,Legendary,2008,8,3015341.21,2208230.06,6.1,117.0,9044
+295,Lost Odyssey,ROMANCE,Director E,Actor 09,Paramount,2007,3,11701395.65,12600929.06,6.0,101.0,6673
+15,Last Reckoning,Fantasy,Director S,Actor 20,Universal,2016,7,45516596.87,95422809.66,6.6,116.0,213037
+307,Wild Kingdom 2,Comedy,Director K,Actor 31,Sony Pictures,2023,10,25308815.08,23848643.27,6.5,112.0,6728
+109,Lost Kingdom,Adventure,Director C,Actor 40,A24,2008,6,48597961.73,200259802.76,6.9,75.0,2808
+529,Hidden Reckoning 3,Action,Director C,Actor 31,Legendary,2010,1,82453784.95,121388265.75,6.6,114.0,1450
+284,Final Storm,Drama,Director G,Actor 13,Walt Disney Studios,2010,2,31041843.27,23121578.58,6.3,112.0,46950
+62,Golden Storm,Animation,Director N,Actor 11,Walt Disney Studios,2018,11,30186040.92,82894802.3,6.9,138.0,8064
+591,Crimson Kingdom,Comedy,Director M,Actor 08,MGM,2019,5,,23733998.25,6.9,114.0,4900
+133,Lost Storm,Comedy,Director S,Actor 34,A24,2006,1,26629812.72,55177336.19,6.3,122.0,10929
+631,Final Horizon,Fantasy,Director F,Actor 02,A24,2016,11,50199412.18,89385660.34,6.1,112.0,20359
+347,Shattered Reckoning,Animation,Director C,Actor 10,Paramount,2017,3,90864306.14,88493171.57,6.7,84.0,11809
+491,Hidden Protocol,FANTASY,Director H,Actor 20,20th Century Studios,2007,2,57734300.68,60548099.06,6.4,123.0,17676
+547,Rising Empire,Romance,Director P,Actor 24,Walt Disney Studios,2006,12,11816889.71,21357402.0,6.3,126.0,4508
+74,Wild Horizon,Animation,Director H,Actor 31,A24,2015,9,70234701.64,57641471.89,6.4,106.0,16965
+630,Wild Requiem 3,ROMANCE,Director I,Actor 11,20th Century Studios,2008,5,5374728.07,5019027.28,6.5,134.0,13811
+330,Final Requiem 2,ANIMATION,Director I,Actor 10,Legendary,2006,2,,26769198.18,6.2,75.0,16933
+68,Silent Shadow,Drama,Director E,Actor 24,A24,2021,6,29536442.58,37854047.24,6.5,105.0,5001
+236,Hidden Frontier,ACTION,Director O,Actor 15,Lionsgate,2010,5,34823867.58,91780581.23,6.3,149.0,7083
+193,Wild Frontier,Horror,Director O,Actor 05,Universal,2020,11,5026795.49,5575985.95,6.2,119.0,18661
+137,Last Echo,Thriller,Director S,Actor 31,Warner Bros,2021,2,9000702.08,11325331.24,6.8,104.0,517
+507,Golden Echo 2,Comedy,Director M,Actor 23,Paramount,2007,12,29592084.97,30242667.78,6.4,106.0,12195
+449,Broken Odyssey,Drama,Director L,Actor 40,A24,2023,3,20562050.93,14931149.43,6.2,122.0,13674
+244,Golden Kingdom,Fantasy,Director K,Actor 28,MGM,2005,3,71932578.78,143285780.89,6.5,128.0,71244
+273,Eternal Odyssey,Horror,Director G,Actor 33, 20th Century Studios  ,2011,7,2872496.49,3958740.45,5.6,124.0,24744
+374,Eternal Storm,Adventure,Director I,Actor 15,Legendary,2015,11,68030444.14,107857925.67,5.8,82.0,4183
+117,Broken Kingdom 3,Horror,Director J,Actor 22,20th Century Studios,2010,12,4641081.89,4381868.25,5.8,112.0,25024
+132,Final Requiem,Sci-Fi,Director O,Actor 31,20th Century Studios,2014,6,43117761.25,80299348.45,5.8,134.0,4043
+294,Eternal Legacy,Thriller,Director G,Actor 01,Lionsgate,2024,1,65246831.06,54124815.6,6.0,103.0,1523
+28,Broken Odyssey,Drama,Director L,Actor 06,MGM,2021,2,7417090.75,8571502.02,6.7,127.0,7129
+304,Crimson Odyssey,Action,Director F,Actor 40,A24,2018,3,61263298.92,73491754.1,6.0,126.0,42527
+44,Eternal Empire,Horror,Director K,Actor 39,Universal,2024,6,3253088.0,3038794.91,6.1,106.0,14904
+131,Wild Protocol,Animation,Director Q,Actor 06,MGM,2017,11,15862447.46,29630075.17,6.2,122.0,16236
+31,Lost Storm,Adventure,Director R,Actor 26,Warner Bros,2007,6,35552471.87,101456975.79,6.1,83.0,3371
+502,Last Storm,Thriller,Director K,Actor 19,Walt Disney Studios,2011,7,36118592.76,80605810.33,6.4,103.0,12660
+230,Last Horizon,ANIMATION,Director N,Actor 37,MGM,2014,6,49950752.46,196331874.02,7.7,132.0,8720
+217,Rising Protocol,Comedy,Director R,Actor 31,A24,2014,6,11417597.06,25507770.15,5.7,95.0,4237
+500,Golden Protocol,Thriller,Director F,Actor 30,Paramount,2007,11,12424795.46,22894733.72,6.3,119.0,15725
+340,Last Legacy,Thriller,Director M,Actor 10,Legendary,2016,10,13171684.49,17639505.81,6.1,113.0,2824
+372,Silent Horizon,Sci-Fi,Director I,Actor 04,Universal,2014,10,63741901.98,63049563.35,6.5,95.0,22156
+350,Final Odyssey,Adventure,Director B,Actor 09,Paramount,2021,7,40706742.47,88618569.41,6.2,97.0,29422
+122,Shattered Frontier,Comedy,Director R,Actor 10,20th Century Studios,2009,6,21350435.65,19783895.43,6.1,111.0,121038
+327,Eternal Storm,Adventure,Director J,Actor 37,Universal,2022,10,39608706.61,55989210.58,6.3,78.0,8628
+544,Shattered Legacy 3,Romance,Director R,Actor 10,Warner Bros,2013,2,42147566.93,20966593.94,5.8,99.0,10097
+29,Final Echo,Thriller,Director R,Actor 33,Legendary,2017,4,13762774.87,13132317.63,,118.0,40127
+130,Crimson Protocol,Thriller,Director I,Actor 40,Universal,2008,12,35548835.44,63253247.71,6.4,91.0,57612
+650,Rising Reckoning,Romance,Director B,Actor 05,Sony Pictures,2014,11,12968004.42,8324532.21,6.0,123.0,28207
+138,Rising Protocol,Fantasy,Director I,Actor 39,Universal,2019,8,91126595.03,119849978.95,6.2,153.0,70833
+176,Broken Shadow,Action,Director T,Actor 05,Lionsgate,2011,8,13883837.4,29804928.03,6.4,123.0,5076
+202,Silent Requiem,Horror,Director G,Actor 14,Sony Pictures,2006,8,2346320.26,3091609.67,6.0,125.0,12030
+543,Lost Storm,FANTASY,Director I,Actor 23,Universal,2006,6,25433480.94,61646620.48,6.5,94.0,27936
+52,Wild Odyssey,Animation,Director O,Actor 33,20th Century Studios,2017,7,43656418.19,50189286.36,6.5,116.0,99054
+41,Final Protocol,Romance,Director G,Actor 10,Legendary,2011,7,7871717.22,19302883.82,6.2,116.0,64636
+632,Golden Legacy,Sci-Fi,Director S,Actor 27,Legendary,2009,5,73581709.67,222699533.98,7.0,96.0,43616
+534,Broken Echo,Sci-Fi,Director H,Actor 05,Paramount,2024,8,28294321.09,70194917.72,6.4,86.0,2251
+645,Rising Shadow,Romance,Director N,Actor 21,Lionsgate,2010,7,14523527.59,15962872.21,6.9,130.0,8418
+17,Golden Kingdom,Fantasy,Director R,Actor 31,A24,2010,5,25500249.86,22078150.06,6.0,85.0,138992
+9,Lost Shadow,Fantasy,Director E,Actor 10,Universal,2007,7,133169137.59,231504387.22,5.6,95.0,37224
+360,Rising Legacy,Fantasy,Director J,Actor 29,MGM,2020,10,61341882.88,79675243.98,6.3,107.0,109861
+323,Golden Frontier,Horror,Director R,Actor 24,Warner Bros,2011,9,2513540.02,2464039.28,5.8,103.0,24571
+351,Shattered Protocol,Thriller,Director E,Actor 16,Paramount,2009,6,,52371950.85,6.0,127.0,29681
+366,Golden Horizon,Romance,Director J,Actor 32,A24,2013,1,15420172.24,10285207.13,6.4,125.0,21795
+289,Golden Empire,Drama,Director P,Actor 38,Paramount,2006,7,15054109.39,8393607.22,5.6,93.0,23964
+255,Last Echo,Thriller,Director L,Actor 16,20th Century Studios,2011,8,15881728.5,11786509.95,6.6,99.0,13248
+611,Last Horizon,FANTASY,Director S,Actor 20,Walt Disney Studios,2015,8,26580300.26,38252862.42,6.6,143.0,133673
+187,Broken Reckoning,Fantasy,Director A,Actor 15,MGM,2008,5,33081890.35,80511097.1,6.0,87.0,78014
+363,Lost Empire,Thriller,Director E,Actor 14,Paramount,2018,4,17292069.64,18617482.59,5.8,90.0,21380
+394,Silent Legacy,Animation,Director F,Actor 22,Universal,2017,2,26404124.02,29647816.37,6.3,100.0,3365
+403,Shattered Legacy 3,Romance,Director R,Actor 08,Legendary,2020,2,9405491.68,7274615.41,6.1,,163438
+247,Hidden Echo,Sci-Fi,Director E,Actor 07, Paramount  ,2014,2,54004540.71,58982122.6,6.1,130.0,5157
+470,Hidden Echo,Drama,Director F,Actor 38,Legendary,2022,8,8998165.62,5198070.96,5.9,127.0,17594
+80,Shattered Echo 2,Fantasy,Director D,Actor 04,20th Century Studios,2020,8,28205959.58,25984366.83,6.6,104.0,7020
+579,Silent Reckoning,Horror,Director A,Actor 30, Lionsgate  ,2014,12,7366013.63,8070685.26,6.0,86.0,7040
+272,Broken Reckoning,Thriller,Director K,Actor 18,Legendary,2009,10,29148526.35,37718918.39,6.8,113.0,13519
+87,Last Legacy,Fantasy,Director B,Actor 20,Walt Disney Studios,2024,2,57123321.51,60615607.4,5.9,128.0,34633
+195,Wild Horizon,Sci-Fi,Director K,Actor 13,Universal,2014,2,67818269.74,160315415.39,6.6,114.0,12953
+50,Wild Kingdom,Comedy,Director G,Actor 08,Paramount,2005,8,27922975.78,23512250.52,6.8,110.0,17822
+297,Wild Echo,Drama,Director S,Actor 39,Paramount,2008,1,20569090.41,22937555.17,6.8,89.0,19788
+429,Final Storm,Romance,Director S,Actor 23,Warner Bros,2023,6,14107877.44,16391376.88,6.8,118.0,4998
+135,Lost Storm,ANIMATION,Director Q,Actor 35,A24,2018,11,76735867.63,97541568.88,6.7,152.0,39936
+158,Golden Protocol,Animation,Director A,Actor 33,Warner Bros,2019,8,54787957.31,65265441.64,5.7,109.0,48363
+637,Wild Requiem,ROMANCE,Director M,Actor 31,Walt Disney Studios,2010,9,11612883.02,7024664.56,6.1,100.0,92403
+58,Final Legacy 2,FANTASY,Director P,Actor 17,Lionsgate,2007,2,15944154.86,17456718.8,6.2,145.0,11030
+563,Crimson Empire,Thriller,Director Q,Actor 21,Legendary,2006,8,8949670.58,11934497.26,6.6,127.0,7445
+216,Last Frontier,Action,Director O,Actor 34,Walt Disney Studios,2016,8,29001830.17,32973998.12,6.4,92.0,17287
+398,Last Frontier 2,Action,Director K,Actor 33,20th Century Studios,2016,10,48369471.6,67504682.73,6.8,99.0,11035
+248,Hidden Echo,Action,Director S,Actor 38,Lionsgate,2024,6,37101497.85,90721145.58,7.1,103.0,9479
+400,Silent Horizon,Action,Director N,Actor 32,20th Century Studios,2006,5,71247084.71,225376644.7,7.6,110.0,17490
+56,Shattered Protocol,Animation,Director K,Actor 02,Legendary,2013,9,81150638.2,46165896.65,6.3,140.0,220634
+271,Crimson Kingdom,Drama,Director K,Actor 19,Paramount,2021,10,15475884.1,13660650.28,6.5,159.0,24624
+627,Crimson Frontier 2,Sci-Fi,Director R,Actor 15,Paramount,2022,9,149623764.87,136424301.47,5.6,134.0,2719
+577,Silent Shadow 2,ROMANCE,Director E,Actor 19,Lionsgate,2014,10,17137108.57,15170479.29,6.0,118.0,8769
+240,Broken Requiem,Drama,Director G,Actor 34,Sony Pictures,2007,1,12026933.47,8847512.57,6.1,135.0,27671
+621,Broken Echo,Animation,Director C,Actor 29,A24,2024,2,29208710.38,47266078.64,7.1,107.0,29442
+601,Rising Empire,Sci-Fi,Director J,Actor 32,A24,2007,12,140983213.27,370918559.38,6.6,102.0,4200
+572,Eternal Requiem,Adventure,Director K,Actor 02,Legendary,2007,10,113447466.95,181927430.46,6.5,133.0,25429
+489,Lost Kingdom,Adventure,Director B,Actor 22,Legendary,2015,12,67192704.28,144158037.95,5.9,102.0,9987
+127,Wild Protocol,Sci-Fi,Director G,Actor 08,Universal,2015,12,54764685.45,235114467.35,6.9,120.0,27547
+26,Last Shadow,Animation,Director S,Actor 29,Warner Bros,2024,12,28841052.13,82209413.93,7.2,99.0,4380
+640,Crimson Echo,Comedy,Director T,Actor 11,Sony Pictures,2008,10,37671125.08,66448886.09,6.6,122.0,16065
+181,Broken Frontier,Comedy,Director G,Actor 22,A24,2008,11,15162433.66,14873149.09,6.2,92.0,1787
+175,Lost Frontier,Fantasy,Director K,Actor 07,Legendary,2014,11,14110414.43,26482748.97,6.0,111.0,16109
+516,Golden Requiem,Animation,Director P,Actor 11,Legendary,2010,3,30883055.77,46137169.12,5.9,125.0,7300
+60,Silent Shadow,Horror,Director R,Actor 16,Paramount,2016,4,5769043.05,3081109.68,5.9,126.0,18026
+559,Crimson Frontier,Adventure,Director O,Actor 33,Walt Disney Studios,2008,11,12556773.04,32566446.14,6.3,118.0,25420
+154,Broken Frontier,THRILLER,Director T,Actor 04,20th Century Studios,2014,2,18634447.36,22889266.62,6.6,115.0,10514
+446,Eternal Reckoning,Adventure,Director G,Actor 23,Paramount,2016,2,92063241.36,129518560.76,6.2,129.0,32533
+198,Hidden Shadow,Comedy,Director H,Actor 11,Lionsgate,2012,5,59255534.23,57675369.49,6.5,94.0,27625
+405,Final Echo,Romance,Director E,Actor 03, Walt Disney Studios  ,2021,2,29767025.29,24259098.7,6.6,122.0,24695
+162,Shattered Empire,Sci-Fi,Director E,Actor 37,Legendary,2011,7,92770111.92,182546582.09,5.9,102.0,17548
+522,Hidden Odyssey 3,Drama,Director L,Actor 18,Sony Pictures,2021,12,5881493.92,7311164.18,6.7,127.0,45214
+575,Broken Storm,Action,Director M,Actor 10,Walt Disney Studios,2011,8,38586836.66,41181398.99,6.2,119.0,7966
+252,Crimson Empire,Sci-Fi,Director E,Actor 33,Sony Pictures,2008,9,45000116.77,49700898.12,5.8,129.0,14632
+382,Final Legacy,Comedy,Director N,Actor 40,Paramount,2023,5,10221813.51,14635614.26,7.3,117.0,3190
+576,Eternal Requiem,Adventure,Director M,Actor 24,Legendary,2007,5,26947308.11,44419374.03,6.4,93.0,107085
+115,Wild Requiem,Adventure,Director R,Actor 02,MGM,2018,2,21431017.12,14083167.78,5.7,90.0,57380
+322,Hidden Kingdom,Action,Director A,Actor 14,Paramount,2014,4,35520447.59,72664025.5,6.9,101.0,56104
+605,Silent Empire,Adventure,Director T,Actor 26,Universal,2008,6,34376715.17,95750531.71,6.4,129.0,5286
+647,Lost Reckoning,Romance,Director K,Actor 20,20th Century Studios,2017,9,15651546.61,14309150.6,6.3,100.0,6275
+357,Crimson Protocol,Comedy,Director E,Actor 27,Walt Disney Studios,2013,11,36835265.41,78839510.03,5.9,112.0,4823
+587,Silent Protocol,ANIMATION,Director P,Actor 10,Paramount,2005,5,35247726.45,59662391.15,6.2,113.0,15545
+225,Eternal Echo,Sci-Fi,Director D,Actor 23,Walt Disney Studios,2023,1,100215675.53,151414195.45,6.5,118.0,9729
+359,Eternal Odyssey,Thriller,Director M,Actor 10,Lionsgate,2019,2,15498321.94,10518925.53,6.1,137.0,8670
+387,Hidden Shadow,SCI-FI,Director L,Actor 11,Lionsgate,2017,4,76944909.9,74736374.67,6.7,86.0,5819
+355,Hidden Storm,Action,Director H,Actor 39,,2017,5,,216401219.03,6.1,126.0,12799
+462,Lost Echo 2,Romance,Director N,Actor 40,MGM,2023,3,22844854.78,21954876.14,7.6,75.0,8178
+55,Eternal Storm,Thriller,Director A,Actor 35,Legendary,2019,5,25272373.85,55027425.85,6.2,104.0,13840
+510,Wild Odyssey,Comedy,Director J,Actor 19,MGM,2018,11,10080527.14,14978154.75,6.7,112.0,59262
+169,Rising Reckoning,Thriller,Director E,Actor 19,A24,2018,11,15422128.26,26187450.1,5.9,123.0,87635
+417,Wild Legacy,Action,Director M,Actor 28,Universal,2021,3,55717448.46,150328360.68,6.3,99.0,36149
+419,Wild Storm,Animation,Director B,Actor 10,Lionsgate,2019,5,43337852.29,68878609.43,6.0,121.0,6700
+225,Eternal Echo,Sci-Fi,Director D,Actor 23,Walt Disney Studios,2023,1,100215675.53,151414195.45,6.5,118.0,9729
+448,Silent Echo 2,Thriller,Director M,Actor 39,Universal,2022,5,36471462.68,84970578.22,6.3,85.0,13246
+25,Crimson Reckoning 3,Adventure,Director P,Actor 26,Universal,2010,3,23919101.85,33230301.53,6.3,133.0,30514
+416,Lost Requiem,Drama,Director F,Actor 32,Walt Disney Studios,2010,1,37809923.69,37188527.27,6.8,142.0,8733
+550,Eternal Protocol 2,ANIMATION,Director L,Actor 07,MGM,2016,4,96111400.25,196437113.52,7.0,118.0,4422
+526,Rising Requiem 2,Romance,Director A,Actor 18,Walt Disney Studios,2018,4,31012404.75,21036271.95,6.6,93.0,22951
+19,Final Odyssey,Comedy,Director F,Actor 24,Warner Bros,2014,2,18116424.16,19851357.0,6.1,102.0,22442
+420,Crimson Requiem,ACTION,Director L,Actor 03,20th Century Studios,2022,3,28650205.12,30111785.81,7.0,132.0,70421
+536,Lost Echo,Horror,Director H,Actor 31,20th Century Studios,2010,3,1850543.56,1832005.13,6.0,121.0,31411
+385,Last Storm,HORROR,Director A,Actor 10,Paramount,2005,9,16993727.06,7599710.58,5.4,93.0,2575
+88,Hidden Empire,Fantasy,Director S,Actor 25,Universal,2014,12,33964898.87,28369351.56,6.7,118.0,241
+428,Golden Shadow,Comedy,Director H,Actor 30, Lionsgate  ,2005,7,47871624.86,98097317.71,,96.0,15783
+305,Rising Legacy,Action,Director M,Actor 38,Legendary,2010,10,28298784.03,62911464.62,6.5,141.0,31491
+411,Silent Requiem,Thriller,Director R,Actor 18,Paramount,2015,10,12597055.37,15549059.2,6.1,131.0,26049
+426,Lost Kingdom,Drama,Director D,Actor 26,Paramount,2023,10,21703033.78,20005522.75,,111.0,26221
+219,Eternal Frontier,Action,Director T,Actor 30,MGM,2023,4,64153850.53,138409493.82,5.9,90.0,19248
+270,Wild Legacy,Drama,Director M,Actor 03,Walt Disney Studios,2024,12,13200148.49,16418672.12,6.8,99.0,1801
+89,Silent Requiem,Sci-Fi,Director Q,Actor 37,A24,2011,7,100312530.26,405060228.89,6.3,111.0,20927
+194,Rising Horizon,Romance,Director T,Actor 40,Legendary,2005,5,18728523.16,14544093.18,6.6,132.0,12044
+601,Rising Empire,SCI-FI,Director J,Actor 32,A24,2007,12,140983213.27,370918559.38,6.6,102.0,4200
+67,Wild Echo,Thriller,Director M,Actor 02, Sony Pictures  ,2007,1,24137650.1,31190758.52,6.6,,1127
+431,Wild Shadow,Drama,Director T,Actor 27,Warner Bros,2022,2,14444712.18,7068832.65,6.1,129.0,21875
+72,Crimson Horizon,Animation,Director T,Actor 24,Lionsgate,2012,2,43977877.65,53008395.28,6.4,92.0,11314
+352,Silent Shadow,ACTION,Director R,Actor 17,A24,2022,7,15581588.84,30663459.5,6.2,122.0,3067
+607,Silent Echo 2,Sci-Fi,Director B,Actor 36,20th Century Studios,2007,8,32098804.14,73629711.82,6.5,88.0,3862
+552,Lost Frontier,COMEDY,Director C,Actor 24,MGM,2018,11,13498211.35,34619451.79,6.9,90.0,11652
+16,Hidden Frontier,Thriller,Director Q,Actor 18,20th Century Studios,2017,10,26321605.97,24249767.16,6.7,100.0,1258
+461,Rising Requiem,Thriller,Director F,Actor 16,A24,2005,1,23001979.92,17056205.88,6.2,82.0,9004
+480,Crimson Protocol,Horror,Director A,Actor 01,Sony Pictures,2005,4,6260163.21,5344531.68,5.8,106.0,10707
+386,Rising Kingdom 3,Adventure,Director G,Actor 22,Lionsgate,2008,1,39984208.06,43137698.8,6.3,115.0,20633
+388,Eternal Reckoning,THRILLER,Director P,Actor 11, MGM  ,2013,8,24817886.91,30616365.21,6.5,113.0,68084
+136,Eternal Odyssey,Horror,Director P,Actor 05,Lionsgate,2013,3,9564151.67,6023414.0,5.7,126.0,36800
+488,Last Frontier,Drama,Director L,Actor 10,Walt Disney Studios,2021,12,40298027.2,60328650.06,6.6,95.0,89731
+182,Silent Kingdom,Horror,Director P,Actor 15,Legendary,2009,9,9674832.73,6458314.34,5.5,75.0,17915
+228,Final Legacy,Adventure,Director L,Actor 14,Legendary,2021,5,41224057.25,62019709.39,6.7,108.0,6241
+622,Broken Empire 3,Fantasy,Director S,Actor 07,Universal,2013,4,41585505.47,48850967.15,6.6,101.0,22580
+105,Last Frontier 2,Thriller,Director D,Actor 20,Paramount,2022,4,23109670.44,25688614.19,6.8,118.0,4503
+269,Silent Requiem,Adventure,Director E,Actor 28,20th Century Studios,2005,6,18769906.55,45741264.71,5.9,90.0,26974
+565,Golden Protocol,Animation,Director H,Actor 27, Walt Disney Studios  ,2010,10,43976304.28,50515591.76,6.4,,9833
+361,Broken Empire,THRILLER,Director R,Actor 36,Legendary,2011,7,26309177.63,23549439.37,6.4,112.0,3981
+535,Broken Protocol,Romance,Director R,Actor 37,MGM,2011,2,20349313.19,11171774.23,6.5,133.0,9477
+242,Hidden Requiem,Action,Director S,Actor 24,Warner Bros,2020,2,41879264.89,72083876.28,6.9,127.0,60810
+320,Broken Empire,Romance,Director A,Actor 04,Paramount,2014,5,9108714.64,10514404.85,6.2,92.0,19217
+204,Final Protocol 3,Fantasy,Director T,Actor 18,Legendary,2005,2,27892587.02,32448424.49,6.5,102.0,62378
+595,Eternal Legacy,Drama,Director G,Actor 34,Paramount,2010,12,20233172.84,18362631.4,6.2,85.0,17090
+84,Broken Protocol,Comedy,Director P,Actor 02,Legendary,2005,3,14667004.85,17357348.85,6.7,89.0,14427
+119,Lost Shadow,Horror,Director T,Actor 23,Sony Pictures,2014,4,2969531.27,3376222.72,5.8,111.0,90545
+97,Hidden Shadow,Fantasy,Director I,Actor 28,Lionsgate,2005,7,41272471.18,57022648.85,6.5,126.0,28145
+167,Silent Kingdom,Action,Director M,Actor 17,Walt Disney Studios,2011,8,39332385.57,46174939.22,6.0,128.0,2965
+356,Rising Horizon,Sci-Fi,Director L,Actor 02,20th Century Studios,2005,1,50781465.46,85843069.71,6.0,133.0,6176
+190,Shattered Frontier 2,Sci-Fi,Director F,Actor 27,Warner Bros,2007,5,33189167.14,47762667.43,5.9,98.0,22779
+604,Eternal Legacy,SCI-FI,Director J,Actor 37,MGM,2014,12,25759456.95,31570060.9,6.0,125.0,29220
+554,Wild Requiem,Animation,Director Q,Actor 09,MGM,2007,2,28310683.97,31076522.32,,126.0,10871
+93,Hidden Kingdom,Horror,Director O,Actor 15,Legendary,2019,5,5372887.89,5973889.11,6.1,114.0,33061
+262,Eternal Echo 3,Fantasy,Director B,Actor 13,Walt Disney Studios,2015,3,36564717.95,39111879.23,6.5,85.0,15604
+139,Golden Empire,Thriller,Director B,Actor 33,Walt Disney Studios,2019,8,17803998.91,17041540.36,6.2,153.0,14762
+277,Rising Storm 2,Romance,Director M,Actor 22,MGM,2019,2,25297677.0,16154007.49,6.6,120.0,11869
+57,Shattered Frontier,Drama,Director I,Actor 16,Warner Bros,2010,7,9595559.08,15386708.54,6.7,,28828
+343,Shattered Shadow,Fantasy,Director P,Actor 35,Universal,2014,7,47798890.87,70501798.8,6.2,90.0,4671
+89,Silent Requiem,Sci-Fi,Director Q,Actor 37,A24,2011,7,100312530.26,405060228.89,6.3,111.0,20927
+463,Final Echo,Thriller,Director F,Actor 38,MGM,2015,4,34336518.93,24925812.04,5.9,141.0,14927
+393,Last Echo,ACTION,Director I,Actor 26,20th Century Studios,2016,1,31432752.17,44690094.42,6.0,,4920
+281,Golden Legacy,ANIMATION,Director S,Actor 27,Legendary,2014,9,21250173.4,30579159.9,6.3,75.0,3119
+140,Final Kingdom,Thriller,Director N,Actor 38,MGM,2019,5,28492635.34,50829558.06,7.3,88.0,2992
+335,Crimson Empire,Adventure,Director K,Actor 28,Warner Bros,2019,3,114647367.59,172038506.71,6.5,75.0,1444
+288,Silent Frontier,Action,Director N,Actor 24,Lionsgate,2007,4,44853487.61,81504795.58,7.0,116.0,77656
+586,Hidden Legacy,Thriller,Director Q,Actor 40, Legendary  ,2015,6,23838255.44,36725429.55,7.0,112.0,5156
+331,Eternal Frontier 2,Adventure,Director H,Actor 05,Walt Disney Studios,2007,5,54025189.48,99405937.17,6.5,84.0,2630
+24,Shattered Kingdom,Horror,Director E,Actor 12,Legendary,2023,9,11474656.72,8932442.1,5.9,143.0,21652
+165,Eternal Shadow,Action,Director R,Actor 34,Walt Disney Studios,2006,5,62959990.03,73883868.21,6.1,114.0,7030
+626,Crimson Shadow,Fantasy,Director O,Actor 30,20th Century Studios,2006,9,43927443.5,47762716.92,6.8,140.0,6067
+311,Golden Echo,Fantasy,Director L,Actor 29,MGM,2020,4,21484845.12,38677988.62,6.7,129.0,13950
+67,Wild Echo,Thriller,Director M,Actor 02,Sony Pictures,2007,1,24137650.1,31190758.52,6.6,,1127
+129,Shattered Frontier,Horror,Director A,Actor 13,MGM,2020,11,5372613.2,7019671.81,6.5,105.0,7647
+515,Eternal Echo,Sci-Fi,Director B,Actor 32,A24,2022,11,33936467.38,68683820.12,6.5,103.0,4772
+241,Shattered Frontier,Romance,Director I,Actor 07,MGM,2023,1,8954468.07,5121440.71,6.4,,30895
+367,Eternal Shadow,Comedy,Director P,Actor 26,A24,2023,4,34089516.43,55336585.81,6.1,116.0,26785
+319,Silent Storm,Thriller,Director O,Actor 06, Walt Disney Studios  ,2016,8,35751747.3,52542309.63,6.3,111.0,2847
+473,Lost Shadow,Animation,Director F,Actor 28,A24,2009,6,18700745.73,30978826.57,6.0,105.0,51535
+263,Silent Frontier,Drama,Director A,Actor 29,Lionsgate,2021,2,17095886.78,22016103.28,6.2,129.0,23035
+99,Rising Empire,THRILLER,Director E,Actor 31,,2014,8,49720403.46,47353782.09,5.9,114.0,21789
+24,Shattered Kingdom,HORROR,Director E,Actor 12,Legendary,2023,9,11474656.72,8932442.1,5.9,143.0,21652
+513,Wild Kingdom,Adventure,Director B,Actor 30,Lionsgate,2006,8,31704878.19,45386862.23,6.2,110.0,360722
+584,Rising Empire,Thriller,Director C,Actor 26,Walt Disney Studios,2007,11,52001259.39,142813627.85,6.8,128.0,10318
+506,Shattered Empire,Comedy,Director B,Actor 10,MGM,2021,1,28865550.86,23833359.25,6.0,112.0,32044
+203,Shattered Horizon 3,ANIMATION,Director A,Actor 31,Universal,2020,9,41238995.59,49952232.32,6.4,126.0,34818
+4,Golden Reckoning,Thriller,Director E,Actor 29,Sony Pictures,2021,7,15959031.29,19193459.23,5.6,102.0,17256
+117,Broken Kingdom 3,Horror,Director J,Actor 22,20th Century Studios,2010,12,4641081.89,4381868.25,5.8,112.0,25024
+332,Wild Empire,Action,Director D,Actor 40,A24,2020,4,37977792.8,71936933.22,6.7,145.0,6400
+590,Silent Legacy,Romance,Director B,Actor 38, Universal  ,2018,10,3199754.09,2871412.65,6.5,127.0,5026
+618,Shattered Echo,Thriller,Director M,Actor 09,Sony Pictures,2010,9,15377631.5,13427640.52,6.5,138.0,9438
+459,Rising Protocol,Comedy,Director E,Actor 22,Universal,2012,3,11630872.93,10541920.75,5.9,,6802
+147,Eternal Storm,Sci-Fi,Director I,Actor 19,Lionsgate,2020,7,24874361.6,37173178.9,6.9,125.0,2087
+358,Rising Requiem,ADVENTURE,Director I,Actor 33,Walt Disney Studios,2023,8,42638391.36,37450241.74,6.0,107.0,58105
+20,Wild Empire 2,Adventure,Director G,Actor 40,Lionsgate,2019,11,30749921.9,59722148.82,6.6,149.0,75409
+329,Final Kingdom,Horror,Director C,Actor 17,Sony Pictures,2008,5,2672441.67,3837928.76,6.3,126.0,5506
+492,Wild Legacy,Fantasy,Director K,Actor 32,MGM,2013,9,34399840.54,46371734.93,7.0,86.0,39654
+261,Golden Odyssey,Adventure,Director A,Actor 29,Paramount,2008,7,100738932.29,225942750.79,6.2,107.0,19970
+299,Golden Reckoning,Drama,Director N,Actor 07,MGM,2011,10,38730272.45,32268044.39,7.3,95.0,12291
+551,Last Odyssey,Thriller,Director B,Actor 26,Warner Bros,2024,10,24217812.54,27585609.57,6.1,101.0,3048
+432,Shattered Reckoning,Action,Director A,Actor 38,20th Century Studios,2007,8,23688459.19,49457169.34,6.9,75.0,2527
+191,Eternal Legacy 2,Drama,Director I,Actor 28,20th Century Studios,2015,7,14954022.24,28515792.95,6.2,87.0,31158
+440,Silent Shadow,Horror,Director F,Actor 07,Legendary,2022,10,2112853.57,2532034.35,5.9,156.0,6741
+624,Eternal Requiem,Romance,Director H,Actor 05,Lionsgate,2022,4,36462167.97,18734996.96,6.7,122.0,226188
+197,Broken Echo,Adventure,Director G,Actor 22,MGM,2024,3,65723772.28,103027468.54,6.2,125.0,8031
+141,Eternal Legacy,HORROR,Director C,Actor 16,Warner Bros,2012,8,1276524.74,1687035.23,,149.0,2689
+83,Shattered Empire,Sci-Fi,Director K,Actor 21,Warner Bros,2006,4,39766807.79,51261478.91,6.8,96.0,22623
+528,Wild Reckoning 3,Animation,Director K,Actor 30,Walt Disney Studios,2008,12,52153564.25,127506908.58,6.8,117.0,85504
+566,Golden Odyssey,Sci-Fi,Director F,Actor 16,MGM,2011,8,82396306.27,118609683.93,6.5,97.0,34679
+453,Broken Echo,THRILLER,Director O,Actor 01,20th Century Studios,2019,3,17020029.79,18946947.63,6.6,126.0,15734
+85,Golden Kingdom,Romance,Director I,Actor 03,20th Century Studios,2008,3,25391515.71,38087061.94,6.9,121.0,59860
+383,Lost Echo,Thriller,Director D,Actor 24,Universal,2017,3,14602630.38,13999034.34,6.6,104.0,10013
+649,Golden Shadow,Adventure,Director R,Actor 33,Sony Pictures,2014,1,92004169.98,85876057.51,5.3,106.0,47474
+180,Rising Frontier,Adventure,Director C,Actor 07,Lionsgate,2017,3,25183991.4,66235281.98,7.1,117.0,15882
+100,Broken Odyssey 3,SCI-FI,Director N,Actor 33,Paramount,2022,7,45666023.62,111365524.37,6.5,138.0,12269
+392,Shattered Legacy,Thriller,Director N,Actor 12,Legendary,2018,10,26040751.96,32801265.34,7.1,125.0,31343
+75,Golden Kingdom,Horror,Director K,Actor 18,20th Century Studios,2023,2,,4741741.17,6.0,116.0,3814
+8,Golden Legacy,Action,Director R,Actor 22,Warner Bros,2011,7,17617256.96,31313938.53,6.0,143.0,15418
+465,Hidden Odyssey,Adventure,Director K,Actor 16,MGM,2018,6,43427977.16,104358619.94,7.0,126.0,7794
+274,Last Protocol 2,Animation,Director K,Actor 05,20th Century Studios,2013,11,62035476.93,76467434.53,6.1,113.0,89209
+280,Crimson Protocol,Comedy,Director M,Actor 03,Warner Bros,2016,4,13422654.56,15127331.92,7.4,89.0,23415
+155,Last Shadow,Adventure,Director M,Actor 11,Warner Bros,2010,4,31494251.35,132365311.65,6.5,80.0,19080
+592,Final Empire,Drama,Director Q,Actor 29,20th Century Studios,2022,12,42558477.49,93244726.84,6.3,133.0,5552
+192,Eternal Requiem,DRAMA,Director G,Actor 19,Sony Pictures,2012,10,18006625.59,13570713.77,6.4,106.0,16617
+598,Eternal Echo,Drama,Director R,Actor 34,A24,2017,8,16329440.95,10247072.45,6.2,120.0,14734
+433,Shattered Protocol,Thriller,Director E,Actor 16,Walt Disney Studios,2017,4,,38056272.12,6.1,105.0,9782
+503,Lost Horizon 2,Drama,Director G,Actor 30,Legendary,2009,7,18396143.36,19524054.81,6.7,94.0,6618
+51,Rising Echo 3,Thriller,Director O,Actor 40,Walt Disney Studios,2017,11,19257928.3,14411386.35,6.7,91.0,9670
+39,Shattered Kingdom,Fantasy,Director C,Actor 38,Paramount,2006,4,25941606.56,42022834.9,6.9,117.0,5341
+209,Last Empire,Action,Director F,Actor 11, Universal  ,2018,5,24493059.53,52047785.37,6.2,117.0,5484
+450,Last Legacy,Comedy,Director P,Actor 35, 20th Century Studios  ,2022,2,35696051.37,27998790.61,6.0,118.0,94763
+6,Silent Horizon,Drama,Director S,Actor 40,Lionsgate,2013,5,25103237.93,22436966.56,7.0,93.0,18861
+76,Last Odyssey,Fantasy,Director R,Actor 40,MGM,2009,3,12894511.19,17749558.15,5.9,112.0,11738
+249,Shattered Shadow,Romance,Director P,Actor 27,Universal,2012,4,11621387.43,10047732.4,5.6,105.0,1327
+48,Hidden Odyssey,Romance,Director P,Actor 31,A24,2006,9,,17317563.33,6.2,122.0,18509
+303,Last Frontier,Fantasy,Director P,Actor 40, Warner Bros  ,2024,12,70396043.66,104666357.44,6.7,128.0,5638
+71,Last Shadow 2,THRILLER,Director C,Actor 36,Warner Bros,2016,3,24738132.32,38058157.24,6.7,113.0,3187
+614,Rising Reckoning,Drama,Director B,Actor 39,Paramount,2015,6,,14471154.4,6.1,77.0,8784
+639,Silent Empire 3,Horror,Director K,Actor 27,Paramount,2019,9,7522835.47,7333831.07,5.7,107.0,4939
+226,Broken Reckoning 2,Horror,Director K,Actor 11,20th Century Studios,2013,4,8285514.6,4490588.1,6.1,121.0,1162
+287,Wild Horizon,Animation,Director Q,Actor 27,Warner Bros,2009,11,73321609.58,92685733.8,6.6,75.0,1912
+12,Golden Storm,Action,Director C,Actor 03,Walt Disney Studios,2022,2,35844908.1,44685170.47,7.4,95.0,27110
+479,Final Kingdom,Fantasy,Director E,Actor 18,Walt Disney Studios,2015,3,23595779.96,33085899.53,6.3,115.0,4433
+151,Hidden Storm 2,Romance,Director F,Actor 32,Legendary,2017,10,14646859.43,9002809.29,6.1,112.0,41425
+495,Silent Requiem 3,Comedy,Director D,Actor 25,Walt Disney Studios,2020,12,21224833.0,29718662.87,6.0,106.0,6208
+116,Wild Kingdom,ROMANCE,Director K,Actor 06,MGM,2013,1,19678276.0,13798603.86,6.5,122.0,24904
+282,Golden Kingdom,ADVENTURE,Director N,Actor 12,Legendary,2013,2,69169182.65,123454090.63,7.3,117.0,23450
+254,Shattered Empire 3,Horror,Director K,Actor 05,Legendary,2009,4,4216729.53,5337268.42,6.0,95.0,4482
+196,Wild Empire,Action,Director A,Actor 38,Legendary,2015,12,47532608.49,65740211.92,6.4,85.0,24876
+617,Hidden Shadow,Romance,Director I,Actor 06,MGM,2022,11,9635447.21,9178518.62,6.4,100.0,50738
+66,Crimson Protocol,Drama,Director L,Actor 10,MGM,2014,11,39539975.38,52233013.0,6.4,91.0,3899
+444,Lost Storm,Sci-Fi,Director E,Actor 06,MGM,2022,6,31503488.23,53452203.05,5.6,,7892
+466,Broken Reckoning,Sci-Fi,Director N,Actor 16,Legendary,2024,5,38969147.37,112393680.93,7.1,119.0,7208
+220,Silent Legacy,Sci-Fi,Director M,Actor 36,A24,2024,10,50932737.64,89160350.6,6.5,126.0,26089
+370,Golden Reckoning,Sci-Fi,Director T,Actor 02,Legendary,2020,6,71612546.55,114420797.62,6.3,108.0,3297
+413,Shattered Kingdom 2,Horror,Director C,Actor 25,Legendary,2007,1,5512995.22,3910578.46,6.0,150.0,40276
+70,Silent Shadow,Drama,Director M,Actor 13,Walt Disney Studios,2006,11,6637117.1,7255851.53,6.4,88.0,84965
+94,Last Protocol,Romance,Director N,Actor 17,20th Century Studios,2013,4,17786820.27,17930416.13,7.1,125.0,20266
+69,Wild Shadow,Drama,Director L,Actor 19,MGM,2017,11,33065505.01,48333881.65,6.3,123.0,21737
+22,Eternal Requiem,Fantasy,Director L,Actor 32,A24,2017,8,39018782.44,63255176.15,6.8,138.0,793
+78,Shattered Horizon,Fantasy,Director T,Actor 16,Walt Disney Studios,2019,12,44391299.05,259901294.38,6.7,127.0,6136
+514,Silent Empire,Horror,Director I,Actor 40,,2024,5,4701909.84,5032156.18,5.9,121.0,19155
+499,Golden Shadow,Horror,Director K,Actor 24, Sony Pictures  ,2014,1,1784428.95,1751019.14,5.9,97.0,20204
+237,Broken Horizon,Fantasy,Director C,Actor 10,Sony Pictures,2005,10,43698836.65,45049362.79,6.5,94.0,18107
+635,Shattered Echo 3,Animation,Director A,Actor 29,MGM,2010,4,86824646.33,95724096.5,5.9,119.0,12365
+602,Silent Empire,Horror,Director S,Actor 02,Warner Bros,2021,7,5823094.88,8486893.09,6.9,123.0,29472
+315,Rising Empire,Action,Director F,Actor 05,Universal,2008,3,45268792.46,73469122.28,6.0,93.0,40891
+126,Rising Legacy,Animation,Director D,Actor 26,A24,2007,5,16236589.66,40792891.02,6.5,117.0,2326
+229,Shattered Shadow,ROMANCE,Director L,Actor 09,Legendary,2018,10,16444617.45,7824605.6,6.1,114.0,19079
+478,Shattered Storm,Animation,Director Q,Actor 02,Lionsgate,2014,10,33508566.27,27455304.03,6.7,88.0,1568
+43,Broken Reckoning 3,Sci-Fi,Director D,Actor 30,Sony Pictures,2006,9,39248334.84,32834239.0,6.2,136.0,35764
+5,Broken Reckoning,Action,Director M,Actor 26,Universal,2020,5,49946514.67,118483002.95,6.6,118.0,66811
+378,Last Protocol,Adventure,Director R,Actor 07,Sony Pictures,2010,12,29862985.65,67963727.78,6.6,122.0,11477
+457,Broken Shadow,Sci-Fi,Director I,Actor 37,Warner Bros,2011,8,27193749.92,49461259.17,7.1,92.0,12757
+523,Last Frontier,Romance,Director F,Actor 09,A24,2012,9,11580160.19,7415006.62,6.6,118.0,4472
+65,Final Frontier,Comedy,Director I,Actor 35, Warner Bros  ,2005,2,10581153.95,13997835.92,5.9,105.0,4339
+40,Final Reckoning,Romance,Director G,Actor 37, Universal  ,2010,6,42812041.26,36792827.68,6.7,118.0,8537
+110,Wild Reckoning,FANTASY,Director F,Actor 11,Legendary,2005,7,25725912.58,76873561.75,6.8,104.0,8955
+256,Hidden Kingdom,Romance,Director O,Actor 03,Sony Pictures,2018,10,34359856.3,26803291.7,6.7,109.0,59182
+518,Lost Empire,Sci-Fi,Director S,Actor 17,Legendary,2015,8,57767277.29,125361853.82,6.8,83.0,7363
+375,Shattered Legacy,Animation,Director C,Actor 34,A24,2014,7,45261914.91,40294840.96,6.9,97.0,15914
+206,Rising Frontier,Adventure,Director P,Actor 14,Legendary,2015,1,47463622.0,63988082.64,6.2,151.0,7508
+243,Broken Requiem,Drama,Director R,Actor 16,Universal,2024,6,26975777.06,45616668.77,6.2,151.0,11680
+148,Lost Shadow,Comedy,Director R,Actor 07,Sony Pictures,2007,5,19493625.45,26141514.59,6.6,79.0,5521
+7,Golden Horizon,Romance,Director J,Actor 18,MGM,2008,7,4566361.91,4768440.23,6.2,104.0,6813
+531,Shattered Protocol,Horror,Director A,Actor 36,Paramount,2023,10,3358430.5,5440121.84,6.3,106.0,18414
+291,Lost Shadow,Thriller,Director S,Actor 01,Sony Pictures,2008,7,21756188.85,38470040.55,6.8,117.0,5638
+447,Lost Shadow,Animation,Director C,Actor 26,A24,2010,11,21454168.47,39345254.29,6.7,113.0,41905
+483,Lost Legacy 3,Horror,Director E,Actor 37,Warner Bros,2024,6,6082942.03,4935261.58,5.8,102.0,18019
+408,Lost Reckoning,Thriller,Director T,Actor 28,,2014,9,24722629.99,24455260.4,5.9,109.0,596867
+570,Eternal Odyssey 3,Thriller,Director E,Actor 13,Paramount,2009,6,8137561.76,8842722.27,5.7,109.0,20474
+111,Last Shadow,ROMANCE,Director F,Actor 12,20th Century Studios,2010,10,6117962.06,5711631.93,6.0,118.0,21146
+557,Wild Shadow 3,Comedy,Director S,Actor 39,20th Century Studios,2024,1,16657998.31,19722436.38,6.8,112.0,22470
+615,Rising Reckoning,Thriller,Director T,Actor 37,Universal,2022,5,19496451.28,35854944.36,6.3,88.0,10477
+260,Last Empire,ANIMATION,Director K,Actor 37,Walt Disney Studios,2010,5,26096664.0,31219020.34,6.5,104.0,15224
+283,Last Legacy,Comedy,Director P,Actor 21, Warner Bros  ,2011,9,19611304.35,15980315.79,6.1,90.0,39211
+123,Wild Reckoning,Romance,Director D,Actor 18,Legendary,2007,6,16997129.77,13883658.64,6.7,100.0,3739
+79,Hidden Horizon,Romance,Director K,Actor 19, Universal  ,2008,5,17193974.7,22253504.78,6.6,119.0,1586
+597,Wild Empire,Adventure,Director I,Actor 09,Universal,2015,6,69587206.73,103025727.2,6.3,94.0,41296
+438,Hidden Storm,Adventure,Director J,Actor 21, Lionsgate  ,2007,2,61166490.23,153515619.4,6.3,127.0,8389
+321,Shattered Horizon 3,Horror,Director D,Actor 08,Warner Bros,2018,7,3725481.85,6183526.62,6.3,106.0,10990
+646,Silent Empire,Horror,Director C,Actor 34,Walt Disney Studios,2023,4,7133189.15,12206905.71,6.4,134.0,65763
+435,Eternal Frontier,Thriller,Director J,Actor 01,,2014,5,15176125.83,20903981.15,6.6,134.0,7431
+152,Last Frontier,Drama,Director R,Actor 21,Legendary,2021,10,16576937.28,7238403.27,5.8,128.0,4521
+376,Crimson Requiem,Sci-Fi,Director C,Actor 30,Walt Disney Studios,2020,9,41242416.44,50881824.13,7.2,110.0,16344
+300,Last Horizon,Romance,Director C,Actor 18,Paramount,2023,7,12399523.5,17839872.93,7.0,156.0,16115
+493,Eternal Odyssey,Fantasy,Director A,Actor 28,MGM,2017,8,76759896.53,111795972.73,6.1,115.0,2033
+437,Lost Shadow,Fantasy,Director R,Actor 17,Legendary,2005,7,18897159.84,22392746.39,6.0,125.0,16118
+553,Lost Legacy,Adventure,Director S,Actor 18,Walt Disney Studios,2020,1,84892194.69,152071938.26,6.8,103.0,5269
+164,Silent Reckoning,Sci-Fi,Director A,Actor 14,MGM,2013,9,51022860.72,67705548.78,5.8,146.0,8112
+625,Rising Shadow,ACTION,Director D,Actor 10,A24,2015,6,26159675.62,40174782.77,6.4,102.0,68512
+397,Rising Storm,Adventure,Director L,Actor 15,Walt Disney Studios,2024,4,26900321.26,51509227.14,6.2,108.0,16581
+439,Broken Horizon,Comedy,Director H,Actor 21,Paramount,2019,12,20234236.91,36658727.39,6.4,92.0,21304
+326,Wild Frontier,Romance,Director M,Actor 02,Paramount,2019,11,22578145.18,20100467.85,6.0,114.0,31467
+404,Final Odyssey 2,Sci-Fi,Director E,Actor 04,20th Century Studios,2019,12,74012533.81,110923929.09,6.0,122.0,16123
+266,Rising Empire,Thriller,Director C,Actor 04,A24,2009,5,8523022.63,11896901.31,6.7,,4937
+578,Lost Requiem,Action,Director D,Actor 40,20th Century Studios,2008,4,75255780.04,113449267.01,7.3,102.0,3942
+533,Broken Legacy,Comedy,Director G,Actor 35,Lionsgate,2012,1,17991224.38,28001792.82,6.6,99.0,6403
+425,Lost Horizon,Animation,Director F,Actor 31,20th Century Studios,2023,8,27653537.75,32143679.37,6.0,116.0,133363
+549,Lost Kingdom,Drama,Director S,Actor 11,Lionsgate,2022,5,9380581.27,7156545.99,6.7,122.0,3521
+302,Hidden Requiem,Adventure,Director G,Actor 01,Warner Bros,2016,4,81382530.8,86487803.67,6.3,116.0,7520
+279,Broken Protocol,Animation,Director C,Actor 19,Sony Pictures,2008,10,81411120.0,96464534.08,6.9,140.0,12492
+144,Broken Shadow,Sci-Fi,Director Q,Actor 12,Paramount,2011,5,56608125.86,122600540.81,6.4,75.0,12740
+359,Eternal Odyssey,Thriller,Director M,Actor 10,Lionsgate,2019,2,15498321.94,10518925.53,6.1,137.0,8670
+620,Last Horizon,Comedy,Director B,Actor 31,20th Century Studios,2020,6,10010771.99,11771601.59,5.7,132.0,12881
+200,Hidden Empire,Romance,Director I,Actor 29,A24,2024,6,17140029.71,17842123.67,6.4,108.0,38599
+42,Silent Shadow,Adventure,Director K,Actor 30,,2010,10,57940123.3,117468584.04,6.5,131.0,19993
+603,Final Kingdom,Comedy,Director I,Actor 18,MGM,2009,4,24223955.7,13891597.29,6.3,148.0,4995
+600,Final Echo 2,Action,Director O,Actor 01,Legendary,2007,4,21126695.03,42356188.02,6.1,110.0,35049
+542,Hidden Echo,Action,Director E,Actor 26,A24,2023,1,68970815.89,83829150.82,6.3,128.0,9634
+365,Crimson Legacy,Fantasy,Director K,Actor 06,MGM,2011,8,26877959.85,33314621.94,6.5,108.0,25761
+232,Hidden Echo,Action,Director Q,Actor 36,Legendary,2022,8,33301309.7,44800866.58,6.8,83.0,27872
+246,Shattered Reckoning,Adventure,Director D,Actor 25,Paramount,2018,10,40656393.24,106381833.46,5.8,124.0,12369
+434,Crimson Echo,Thriller,Director C,Actor 01,Paramount,2005,5,12247557.18,13889264.05,6.5,116.0,14365
+314,Crimson Reckoning 3,Fantasy,Director D,Actor 26,A24,2019,7,30127649.82,49804262.16,6.7,131.0,21415
+168,Shattered Requiem,Thriller,Director F,Actor 17,Warner Bros,2020,3,29236797.5,35136120.64,5.8,98.0,7081
+460,Final Frontier,Fantasy,Director R,Actor 21,20th Century Studios,2023,10,27116944.99,31880156.84,6.3,94.0,39778
+333,Lost Requiem,Action,Director O,Actor 31,Universal,2020,1,33414687.29,24230288.24,6.0,97.0,4222
+159,Crimson Horizon,Horror,Director T,Actor 37, Legendary  ,2009,10,3579678.41,2564820.95,5.9,118.0,1927
+223,Silent Odyssey 3,Horror,Director N,Actor 03,Sony Pictures,2008,9,8575033.51,10659420.66,6.8,128.0,226334
+264,Golden Requiem,Animation,Director P,Actor 37,A24,2007,8,60722302.55,83653327.38,6.5,108.0,20750
+427,Eternal Protocol,Drama,Director E,Actor 15,Lionsgate,2010,5,7776066.98,6562033.87,5.9,104.0,42174
+30,Shattered Storm 2,Comedy,Director O,Actor 08,Lionsgate,2023,12,23082688.1,44152883.0,7.0,135.0,34285
+239,Shattered Legacy 3,Thriller,Director F,Actor 34,Universal,2016,12,14036148.49,19745520.66,5.9,129.0,6870
+251,Silent Kingdom,Animation,Director B,Actor 12,A24,2009,12,86248347.93,149085121.9,6.3,118.0,5445
+163,Eternal Kingdom,Adventure,Director B,Actor 15,Legendary,2015,4,21384629.27,20361749.98,5.9,119.0,8003
+150,Silent Echo,Fantasy,Director S,Actor 31,,2010,9,21981562.49,24212333.29,6.5,91.0,15966
+227,Last Empire 3,Romance,Director T,Actor 34,Universal,2009,6,14481331.97,16505467.63,6.1,161.0,33455
+354,Silent Requiem,Adventure,Director S,Actor 23,Paramount,2010,11,180142958.51,319140098.96,6.8,80.0,62050
+456,Lost Requiem,Sci-Fi,Director D,Actor 22,Legendary,2010,12,96339126.02,168032673.87,6.2,113.0,119382
+580,Wild Echo 2,Comedy,Director K,Actor 11,Walt Disney Studios,2017,5,35058040.81,65104431.66,6.9,111.0,40539
+95,Broken Shadow,Horror,Director D,Actor 32,MGM,2022,10,2523872.98,2792953.57,6.5,105.0,26414
+441,Eternal Legacy,Action,Director D,Actor 23,A24,2024,10,80433745.19,164772177.51,6.4,121.0,13184
+437,Lost Shadow,Fantasy,Director R,Actor 17,Legendary,2005,7,18897159.84,22392746.39,6.0,125.0,16118
+222,Hidden Requiem,COMEDY,Director I,Actor 20,Walt Disney Studios,2016,2,37922013.21,45758013.26,6.4,118.0,28774
+86,Hidden Legacy 2,Action,Director S,Actor 03,Walt Disney Studios,2005,10,40389414.65,73352633.52,7.6,119.0,10347
+389,Crimson Legacy,Adventure,Director C,Actor 03,Sony Pictures,2018,4,90298619.37,267719306.6,7.0,76.0,12569
+188,Wild Odyssey,Horror,Director P,Actor 10,Lionsgate,2017,6,4662371.53,2731728.99,5.3,105.0,1838
+474,Broken Echo,Adventure,Director R,Actor 06,Legendary,2024,7,46030095.47,97793566.94,6.5,80.0,436
+215,Crimson Requiem,Horror,Director B,Actor 29,20th Century Studios,2024,9,7584763.22,8755411.25,6.0,96.0,13565
+90,Silent Echo,Drama,Director K,Actor 18,Paramount,2017,10,8356635.63,7149404.92,6.4,128.0,13878
+590,Silent Legacy,ROMANCE,Director B,Actor 38,Universal,2018,10,3199754.09,2871412.65,6.5,127.0,5026
+35,Crimson Echo,Action,Director T,Actor 38,Warner Bros,2020,11,91852306.5,257017776.37,6.4,113.0,5318
+218,Silent Odyssey 3,Action,Director D,Actor 12,Paramount,2008,12,28407638.36,85932915.15,6.2,120.0,6750
+73,Lost Reckoning,Comedy,Director F,Actor 14,A24,2024,11,19304494.56,35592689.07,6.4,130.0,13943
+306,Final Frontier,Comedy,Director F,Actor 08,A24,2005,3,10391685.99,14833811.58,6.6,124.0,24360
+221,Silent Legacy,Thriller,Director M,Actor 37,Walt Disney Studios,2005,12,31312221.08,50899449.02,6.6,75.0,3275
+214,Last Protocol,Horror,Director H,Actor 10, Sony Pictures  ,2018,7,4015239.11,5393679.96,6.1,131.0,9664
+581,Final Frontier 2,Romance,Director N,Actor 39,20th Century Studios,2023,12,14579285.66,32359447.29,7.2,133.0,50316
+395,Crimson Shadow 3,Drama,Director E,Actor 24,Warner Bros,2017,5,14947193.37,17621760.44,6.0,96.0,48190
+368,Shattered Empire,Horror,Director B,Actor 12,Warner Bros,2018,10,3601074.11,3086474.05,5.8,103.0,73049
+13,Eternal Frontier,Sci-Fi,Director C,Actor 38,Universal,2008,3,49616069.85,44798764.64,7.0,111.0,5284
+571,Rising Frontier 2,Comedy,Director T,Actor 34,Lionsgate,2011,7,12955328.19,21171465.15,6.2,75.0,189542
+344,Crimson Empire,HORROR,Director C,Actor 33,20th Century Studios,2010,9,8012421.85,7107729.94,6.0,107.0,57202
+199,Rising Kingdom,Drama,Director I,Actor 14,Legendary,2005,7,33484615.3,45552815.8,7.1,122.0,7768
+235,Crimson Echo,Horror,Director B,Actor 16,Lionsgate,2008,3,2002960.86,3236338.22,6.3,98.0,6665
+421,Last Protocol,Animation,Director R,Actor 40,MGM,2019,8,61814022.67,68800279.19,6.2,97.0,19475
+560,Wild Requiem,Adventure,Director B,Actor 16,MGM,2022,12,15323884.15,25549317.78,6.0,83.0,14025
+527,Lost Echo 2,Horror,Director Q,Actor 07,Walt Disney Studios,2005,9,,2010424.78,6.1,84.0,6500
+298,Crimson Requiem,Comedy,Director F,Actor 13,A24,2010,5,19850223.61,26999553.37,6.5,95.0,7773
+64,Broken Empire 2,Action,Director B,Actor 35,Warner Bros,2017,5,78806859.45,95811457.62,5.9,122.0,10470
+14,Golden Storm,ADVENTURE,Director Q,Actor 02,Legendary,2006,9,46506481.68,56913787.44,6.3,130.0,24147
+436,Final Empire,Fantasy,Director C,Actor 24,Warner Bros,2009,4,62270742.92,90823617.97,6.6,96.0,52031
+18,Shattered Storm,Adventure,Director Q,Actor 39,Warner Bros,2022,1,37345314.18,87156920.95,6.4,94.0,10200
+556,Hidden Odyssey 2,Fantasy,Director M,Actor 39,A24,2006,11,39353471.84,55453248.11,5.9,113.0,17195
+349,Rising Reckoning 3,Thriller,Director R,Actor 09,A24,2023,8,15484267.45,22743622.49,6.5,98.0,24966
+208,Last Horizon,Adventure,Director G,Actor 11,Warner Bros,2023,12,56802201.29,96541094.08,6.2,95.0,37429
+91,Golden Reckoning,Comedy,Director J,Actor 16,Warner Bros,2023,8,11645749.93,13485318.83,6.7,86.0,21767
+308,Silent Shadow,Romance,Director H,Actor 07,Legendary,2024,10,43643311.27,101330689.36,6.6,107.0,17689
+342,Lost Shadow,Drama,Director S,Actor 20,Lionsgate,2023,7,15660030.24,23007758.72,7.2,103.0,35535
+381,Silent Empire 2,Sci-Fi,Director M,Actor 38,Legendary,2019,2,18371967.82,28863198.91,6.1,141.0,18893
+345,Eternal Shadow,Fantasy,Director T,Actor 16,Warner Bros,2014,9,52836642.95,48455544.84,6.7,121.0,2883
+472,Wild Shadow,Thriller,Director M,Actor 15,,2019,11,39633386.46,79883014.28,,115.0,723
+540,Crimson Storm,Adventure,Director A,Actor 06,Warner Bros,2024,8,18944113.93,42084839.97,6.2,114.0,10725
+33,Last Requiem,Comedy,Director A,Actor 27,Warner Bros,2018,8,23426802.05,21580209.5,6.4,108.0,16588
+628,Broken Horizon,Action,Director S,Actor 32,Paramount,2013,6,129229404.56,286475020.39,7.3,95.0,39130
+173,Crimson Horizon,Animation,Director J,Actor 24,Warner Bros,2013,3,15406186.44,23776722.02,6.2,106.0,1741
+573,Golden Kingdom,Comedy,Director L,Actor 05,Lionsgate,2015,7,22683990.11,29378921.58,6.7,106.0,2462
+574,Golden Kingdom,Drama,Director O,Actor 01,Warner Bros,2019,10,10719029.69,15333932.45,6.3,132.0,13779
+409,Lost Requiem,Fantasy,Director Q,Actor 06, 20th Century Studios  ,2014,7,123704709.51,111670578.51,6.2,104.0,66169
+613,Last Horizon,Romance,Director E,Actor 16,Legendary,2022,4,5341160.7,4133581.04,6.2,142.0,17478
+609,Last Empire,Thriller,Director N,Actor 11,Legendary,2012,6,9857068.16,19468832.91,7.2,92.0,1348
+201,Last Echo,Action,Director M,Actor 11,Paramount,2005,12,14912392.31,32879706.32,6.3,88.0,12862
+293,Broken Legacy,Drama,Director E,Actor 24,Walt Disney Studios,2013,2,17136155.68,13596028.58,6.6,98.0,3529
+585,Hidden Echo 3,Drama,Director C,Actor 12,Universal,2023,12,17953494.36,31211562.01,6.7,142.0,21528
+511,Lost Frontier,Animation,Director O,Actor 31,MGM,2011,4,11969597.4,11500156.15,6.2,141.0,16227
+616,Rising Legacy,Fantasy,Director H,Actor 18,Legendary,2010,11,24017012.42,44104315.85,6.4,138.0,5353
+568,Lost Legacy,Animation,Director J,Actor 25,Lionsgate,2005,4,14970719.79,26486686.02,5.8,87.0,1244
+596,Broken Empire,Drama,Director M,Actor 28,A24,2012,10,28471050.88,11682530.91,6.4,121.0,4430
+476,Golden Shadow,Comedy,Director G,Actor 34,Paramount,2018,6,14809456.7,22060966.58,6.1,113.0,8731
+490,Golden Reckoning,Fantasy,Director T,Actor 25,Universal,2012,5,40733458.57,88435299.63,6.3,97.0,12268
+593,Final Empire,Drama,Director T,Actor 23, 20th Century Studios  ,2006,10,15858887.13,21234847.9,6.3,112.0,8651
+589,Broken Horizon,Action,Director D,Actor 05,Walt Disney Studios,2007,7,43767982.13,56809833.61,6.0,91.0,30962
+134,Lost Reckoning,Action,Director E,Actor 23,Universal,2012,2,33769024.99,49682761.7,5.9,116.0,27362
+61,Shattered Echo,DRAMA,Director G,Actor 08,Warner Bros,2011,11,21877758.65,31048340.41,6.9,108.0,32808
+27,Wild Requiem,Action,Director B,Actor 21,A24,2008,3,,56896361.81,6.4,117.0,14461
+101,Lost Horizon 3,Comedy,Director H,Actor 19,MGM,2010,3,23395573.16,77619500.92,7.0,101.0,64785
+532,Wild Reckoning,Drama,Director J,Actor 35,Sony Pictures,2010,11,26743044.93,26638157.08,6.3,100.0,14521
+521,Hidden Echo,DRAMA,Director E,Actor 33,A24,2023,10,8943191.44,6895659.73,5.4,121.0,36087
+364,Wild Odyssey,Sci-Fi,Director M,Actor 04,Walt Disney Studios,2020,2,22810832.97,24651064.08,,99.0,11134
+310,Crimson Shadow,Drama,Director C,Actor 06,Lionsgate,2012,2,12056959.14,13834436.14,6.6,121.0,28121
+253,Wild Kingdom,Thriller,Director A,Actor 27,Warner Bros,2021,1,28651651.27,17999872.38,6.5,97.0,52139
+545,Last Horizon 2,Adventure,Director M,Actor 14,Legendary,2017,10,32863454.26,63540131.74,6.5,98.0,7767
+482,Rising Empire,Comedy,Director G,Actor 25,A24,2016,3,17199603.56,21147735.15,6.7,90.0,16291
+442,Wild Protocol,SCI-FI,Director Q,Actor 34,Warner Bros,2011,10,126038130.35,134262991.21,6.5,121.0,17738
+477,Lost Storm,Romance,Director D,Actor 32,Sony Pictures,2022,9,13603589.46,9585247.44,7.0,103.0,6376
+23,Rising Echo,Horror,Director E,Actor 11,Universal,2007,6,5300318.82,4527081.43,6.1,127.0,9307
+63,Golden Frontier,Fantasy,Director I,Actor 06,Universal,2023,12,26213483.16,22025196.14,6.0,94.0,4882
+149,Broken Requiem,Drama,Director D,Actor 30,Universal,2017,12,14478366.09,16362414.1,6.3,98.0,31216
+484,Crimson Requiem,Sci-Fi,Director N,Actor 31,A24,2018,11,42947168.98,106924447.78,7.1,85.0,3974
+608,Broken Odyssey 2,Adventure,Director J,Actor 03,Paramount,2017,8,39541202.98,38424017.81,6.4,126.0,22929
+258,Hidden Kingdom,Adventure,Director N,Actor 27,Lionsgate,2005,5,26831462.03,101246663.55,6.7,109.0,81177
+53,Silent Requiem 2,Action,Director C,Actor 12,Universal,2015,10,33235910.17,61617527.14,7.0,80.0,23551
+243,Broken Requiem,Drama,Director R,Actor 16,Universal,2024,6,26975777.06,45616668.77,6.2,151.0,11680
+174,Last Kingdom,Fantasy,Director D,Actor 05,MGM,2024,3,40411856.65,50863945.13,6.5,104.0,14788
+36,Crimson Kingdom,Comedy,Director B,Actor 08,Universal,2010,2,53209550.73,65175661.69,6.2,93.0,22520
+179,Wild Frontier 2,Fantasy,Director L,Actor 08,Universal,2024,4,29023712.9,43577893.61,6.9,124.0,22530
+121,Silent Horizon,Romance,Director S,Actor 34,Sony Pictures,2007,12,10468407.19,12670129.56,6.8,141.0,19931
+276,Shattered Storm,Horror,Director G,Actor 19,Lionsgate,2011,3,5216227.51,4197614.98,6.2,112.0,11755
+45,Last Reckoning,Action,Director P,Actor 22,20th Century Studios,2008,9,72512069.57,64704598.18,6.6,96.0,58067
+301,Wild Legacy,Thriller,Director A,Actor 13,Lionsgate,2008,6,13899892.6,23959240.11,6.7,83.0,31187
+77,Rising Odyssey 2,Animation,Director P,Actor 38,Lionsgate,2013,2,31123405.51,28963031.02,6.1,106.0,64230
+369,Lost Horizon,Animation,Director C,Actor 14,Walt Disney Studios,2023,8,54290338.94,77598219.28,7.5,81.0,35954
+213,Crimson Shadow,Fantasy,Director H,Actor 35,Lionsgate,2014,4,24751132.86,36894885.56,6.3,115.0,1733
+268,Shattered Legacy 2,Action,Director J,Actor 25,Universal,2014,8,28011552.8,46287271.94,5.5,132.0,42220
+312,Broken Horizon 2,Animation,Director L,Actor 17,Paramount,2023,6,47269559.26,54718722.88,6.2,99.0,24869
+445,Silent Odyssey,Horror,Director N,Actor 30,Sony Pictures,2023,11,2155780.12,2891756.62,7.0,140.0,30470
+504,Rising Kingdom 2,Fantasy,Director D,Actor 03,Legendary,2006,11,18746929.87,40881575.02,7.3,120.0,3058
+496,Hidden Protocol,Romance,Director I,Actor 05,Paramount,2020,12,9420938.63,14350140.0,6.3,89.0,2827
+34,Silent Kingdom,Comedy,Director F,Actor 27,,2005,1,32591449.58,18128967.89,5.5,85.0,1025
+10,Shattered Protocol,Fantasy,Director F,Actor 40,MGM,2008,2,32159913.82,25506908.49,6.0,115.0,75886
+161,Shattered Storm 3,Drama,Director M,Actor 16,A24,2024,6,22673009.06,18362927.32,6.5,129.0,19949
+286,Last Protocol,Action,Director J,Actor 03,MGM,2015,12,21973357.89,38158296.64,6.3,128.0,32234
+296,Shattered Reckoning,Animation,Director H,Actor 35,Warner Bros,2023,3,19548297.86,36113063.46,7.0,98.0,11076
+278,Wild Frontier,FANTASY,Director J,Actor 16,A24,2017,4,56836541.74,64210704.78,6.6,93.0,7154
+648,Lost Echo 2,Sci-Fi,Director L,Actor 02,Walt Disney Studios,2015,3,29045353.52,48866819.23,6.6,,30579
+485,Lost Shadow,Comedy,Director R,Actor 21,Legendary,2014,6,24466645.87,19044251.17,6.1,113.0,13743
+497,Golden Shadow,Animation,Director B,Actor 10,Universal,2022,3,28965667.22,46272399.36,5.7,98.0,44484
+183,Last Frontier,Romance,Director K,Actor 33,Paramount,2019,1,9588776.86,4502644.69,5.9,107.0,7046
+638,Silent Storm,Action,Director T,Actor 15, Walt Disney Studios  ,2023,8,93516828.74,229820972.29,6.2,110.0,12841
+37,Broken Echo,Adventure,Director I,Actor 07,Sony Pictures,2006,10,25390638.59,44129188.5,6.2,108.0,19178
+157,Last Kingdom,Adventure,Director B,Actor 25,Lionsgate,2020,8,53433190.42,39091035.58,6.2,129.0,13481
+3,Rising Protocol,Sci-Fi,Director N,Actor 19,Paramount,2020,12,38804952.77,73818039.79,7.3,108.0,4698
+509,Shattered Protocol,Animation,Director D,Actor 40,A24,2011,8,49636774.87,30530950.32,6.6,103.0,43778
+498,Last Horizon 2,Action,Director R,Actor 32,20th Century Studios,2016,11,40301512.33,43592063.32,6.8,132.0,32947
+309,Hidden Echo,Animation,Director Q,Actor 02,Legendary,2010,9,43745371.51,41200212.52,6.5,119.0,11528
+290,Hidden Legacy,Comedy,Director Q,Actor 35,Universal,2017,8,24416375.53,27674262.34,6.2,83.0,63000
+561,Lost Protocol,Fantasy,Director J,Actor 31,Walt Disney Studios,2007,9,37565068.39,33146699.48,5.5,112.0,16084
+415,Silent Frontier,Comedy,Director T,Actor 13,Sony Pictures,2019,1,20752763.46,31484019.8,6.6,105.0,13871
+422,Broken Requiem,Comedy,Director B,Actor 07,MGM,2016,3,56944580.64,54204075.26,6.3,125.0,10265
+142,Eternal Legacy,HORROR,Director F,Actor 14,Lionsgate,2008,11,5306000.78,4595662.49,5.9,127.0,2950
+224,Silent Frontier,Horror,Director A,Actor 36,Universal,2015,11,968407.73,1550438.47,,103.0,112298
+184,Wild Frontier,Sci-Fi,Director B,Actor 08,Warner Bros,2021,7,85090089.16,160694014.64,6.7,123.0,3725
+629,Silent Shadow 3,Fantasy,Director S,Actor 11,Universal,2018,6,169261355.69,308662806.35,6.9,130.0,17388
+512,Lost Kingdom,Animation,Director M,Actor 30,Sony Pictures,2017,6,130887226.56,244594907.92,6.7,104.0,4665
+612,Last Reckoning,Thriller,Director G,Actor 34, Universal  ,2024,11,15591006.47,18085389.25,6.3,141.0,24383
+118,Hidden Requiem,Adventure,Director A,Actor 24,Lionsgate,2012,9,81241355.35,96081877.1,6.5,79.0,11062
+2,Hidden Storm,Sci-Fi,Director N,Actor 20,20th Century Studios,2008,5,37400310.24,48519575.37,7.0,85.0,3118
+114,Wild Reckoning,Animation,Director D,Actor 04,Warner Bros,2018,11,26470657.43,34062256.2,6.2,153.0,18532
+641,Wild Frontier,Thriller,Director I,Actor 21,Warner Bros,2007,3,22027918.59,39715061.06,6.3,126.0,18904
+166,Crimson Frontier,Drama,Director E,Actor 06,Universal,2008,2,12294820.1,13794539.66,6.3,113.0,4747
+185,Wild Echo,Action,Director O,Actor 39,,2023,3,58577809.03,35688677.53,6.5,133.0,467
+373,Broken Legacy 3,Drama,Director N,Actor 19,Warner Bros,2012,11,37229020.32,35933851.22,7.5,106.0,14001
+275,Broken Legacy,Sci-Fi,Director E,Actor 37,Warner Bros,2022,3,38631091.88,41897836.18,6.0,112.0,7414
+1,Shattered Frontier,Sci-Fi,Director I,Actor 17,Walt Disney Studios,2011,3,38660308.58,37854525.83,6.2,120.0,7971
+567,Silent Echo,Comedy,Director N,Actor 40,Walt Disney Studios,2022,2,20562385.36,39908324.25,7.1,120.0,15796
+541,Golden Frontier,Thriller,Director I,Actor 39,Paramount,2016,1,7972483.02,10666668.69,6.6,128.0,24684
+501,Final Legacy 3,Action,Director M,Actor 01,Universal,2015,12,35714669.65,75199312.69,6.4,93.0,32272
+384,Final Echo 3,DRAMA,Director E,Actor 01,Sony Pictures,2009,1,24997741.02,11393339.73,5.6,144.0,6633
+406,Broken Storm,Thriller,Director N,Actor 10,Sony Pictures,2006,6,37821173.81,50534631.95,,100.0,29908
+562,Eternal Requiem 2,Animation,Director H,Actor 36,20th Century Studios,2020,8,36391301.13,54981159.69,6.9,100.0,23745
+21,Shattered Kingdom,Horror,Director S,Actor 21,Walt Disney Studios,2007,2,5113486.86,3730590.23,6.7,128.0,22023
+177,Broken Frontier,Drama,Director T,Actor 18,MGM,2023,11,26699996.82,20585985.72,6.3,119.0,25248
+336,Hidden Storm,Comedy,Director E,Actor 29,Legendary,2020,5,34717477.2,60688024.2,6.0,112.0,11767
+380,Broken Legacy,Comedy,Director Q,Actor 08, Sony Pictures  ,2017,10,21718274.3,19098582.89,6.3,112.0,8527
+546,Silent Shadow,Romance,Director K,Actor 11,Warner Bros,2019,6,7518828.84,11364319.89,6.6,119.0,13542
+172,Final Echo,Fantasy,Director K,Actor 26,A24,2024,9,64458317.92,35881124.49,6.4,94.0,28468
+520,Last Kingdom,Animation,Director C,Actor 20,MGM,2021,1,68500924.37,70640080.17,6.8,110.0,64148
+508,Hidden Echo,Romance,Director Q,Actor 04,20th Century Studios,2018,1,15426789.43,11801067.52,6.1,112.0,2969
+153,Crimson Storm,Sci-Fi,Director O,Actor 35,Lionsgate,2017,9,58112286.91,81716832.21,6.5,116.0,75776
+619,Last Kingdom,Thriller,Director D,Actor 36,Lionsgate,2010,2,36176417.78,39421463.36,6.6,112.0,34580
+414,Eternal Echo,Comedy,Director B,Actor 31,Lionsgate,2015,10,24134014.54,12406716.06,5.6,117.0,5486
+610,Wild Echo,Adventure,Director S,Actor 38,Walt Disney Studios,2023,12,44662167.44,101932068.41,7.2,102.0,6340
+623,Lost Protocol,Fantasy,Director A,Actor 12,Warner Bros,2009,5,76955274.14,121090865.62,6.4,118.0,1434
+582,Hidden Requiem,Animation,Director L,Actor 23,Warner Bros,2015,1,15484928.94,31104605.08,6.4,120.0,122957
+642,Silent Reckoning 3,Adventure,Director E,Actor 01,Universal,2013,8,52917156.09,90211287.25,5.9,135.0,38827
+317,Last Storm,Sci-Fi,Director F,Actor 35,MGM,2006,9,66225459.9,61661397.04,5.7,139.0,4093
+259,Hidden Horizon,Adventure,Director T,Actor 03,Paramount,2011,3,50005205.84,66068214.6,6.9,111.0,7012
+475,Final Protocol,Fantasy,Director S,Actor 35,Sony Pictures,2006,10,65782712.99,86057450.15,6.7,112.0,24268
+338,Final Requiem,Fantasy,Director S,Actor 25,Walt Disney Studios,2008,1,43643527.07,104834988.45,6.6,147.0,14061
+539,Last Empire,Comedy,Director P,Actor 10,A24,2018,11,14935120.58,20808153.66,6.0,120.0,13275
+505,Wild Legacy 2,Horror,Director F,Actor 03,Warner Bros,2014,2,2628688.1,2018450.79,5.7,140.0,42048
+399,Eternal Echo 2,Animation,Director B,Actor 35,Legendary,2019,3,35021295.63,42537365.91,6.0,113.0,35537
+424,Rising Requiem 3,Thriller,Director E,Actor 27,Universal,2012,7,44770121.7,58878578.01,5.9,107.0,6467
+606,Rising Storm,Romance,Director D,Actor 34,Warner Bros,2009,6,38459851.42,45850420.5,6.5,107.0,196924
+149,Broken Requiem,Drama,Director D,Actor 30,Universal,2017,12,,16362414.1,6.3,98.0,31216
+481,Eternal Legacy,Sci-Fi,Director I,Actor 03,20th Century Studios,2015,3,33129760.51,49016484.41,6.5,83.0,25714
+423,Shattered Legacy,Horror,Director E,Actor 19,Warner Bros,2021,7,3429140.82,5376252.89,,99.0,6322
+120,Final Legacy 3,Comedy,Director T,Actor 16,Walt Disney Studios,2009,10,20096730.45,19466234.88,6.6,123.0,27317
+386,Rising Kingdom 3,Adventure,Director G,Actor 22,Lionsgate,2008,1,39984208.06,43137698.8,6.3,115.0,20633
+635,Shattered Echo 3,Animation,Director A,Actor 29,MGM,2010,4,86824646.33,95724096.5,5.9,119.0,12365
+257,Wild Empire,Comedy,Director F,Actor 20,Lionsgate,2008,12,20029130.11,41856328.27,6.1,133.0,9300
+644,Crimson Reckoning,Animation,Director E,Actor 30,Sony Pictures,2019,8,12046896.84,14849613.32,6.0,108.0,6451
+250,Shattered Odyssey,Comedy,Director L,Actor 33,MGM,2023,5,42875503.1,83296876.96,6.6,95.0,16671
+102,Lost Kingdom,Thriller,Director E,Actor 11,20th Century Studios,2022,3,10255837.51,12677541.44,5.7,107.0,6934
